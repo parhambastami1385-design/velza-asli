@@ -1,0 +1,6 @@
+{
+  "name": "VELZA MARKET | ولزا مارکت",
+  "description": "فروشگاه تخصصی محصولات دیجیتال تلگرام شامل استارز، پریمیوم، گیفت‌های استارزی و سرویس اختصاصی با تسویه حساب امن، پیگیری سفارش و پنل مدیریت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
